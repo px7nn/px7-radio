@@ -12,6 +12,15 @@
 
 </div>
 
+> [!WARNING]
+> **This project has been discontinued and will no longer receive updates, bug fixes, or new features.**
+>
+> However, if you're looking for a more dedicated terminal music experience, check out [px7-music](https://github.com/px7nn/px7-music).
+>
+> **Thank you to everyone who supported this project along the way!!!**
+>
+> This repository will remain available as an archive for historical reference.
+
 # PX7 Terminal Radio  
   
 PX7 Terminal Radio is a lightweight, feature-rich **command-line internet radio player** built in Python.
